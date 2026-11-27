@@ -48,7 +48,7 @@ Using `as const` instructs TypeScript to suppress type widening deeply across da
 ```typescript
 // 1. Without 'as const' (Properties widen to string and number):
 const configDefault = {
-  endpoint: "https://api.nimman.com",
+  endpoint: "https://api.example.com",
   retries: 3,
   debug: true
 };
@@ -57,12 +57,12 @@ const configDefault = {
 
 // 2. With 'as const' (Deep immutable literal types):
 const configConst = {
-  endpoint: "https://api.nimman.com",
+  endpoint: "https://api.example.com",
   retries: 3,
   debug: true
 } as const;
-// Inferred: { readonly endpoint: "https://api.nimman.com"; readonly
-// retries: 3; readonly debug: true; }
+// Inferred: { readonly endpoint: "https://api.example.com";
+// readonly retries: 3; readonly debug: true; }
 ```
 
 ### B. Narrowing APIs via Union of Object Values
