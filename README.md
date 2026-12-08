@@ -2,7 +2,7 @@
 
 > **"Learn, refresh, and master core engineering concepts by answering 21 targeted questions."**
 
-[![GitHub Stars](https://img.shields.io/badge/GitHub-Star%20Repo-blue?style=for-the-badge&logo=github)](https://github.com/manojkumar-nt/tech-21-interview-handbook)
+[![GitHub Stars](https://img.shields.io/badge/GitHub-Star%20Repo-blue?style=for-the-badge&logo=github)](https://github.com/manojkumar-nt/tech-21-handbook)
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg?style=for-the-badge)](https://creativecommons.org/licenses/by-nc/4.0/)
 [![Editions: 15 Volumes](https://img.shields.io/badge/Editions-15%20Volumes-success?style=for-the-badge)](#-series-catalog)
 [![Questions: 45 Free / 315 Total](https://img.shields.io/badge/Questions-45%20Free%20%7C%20315%20Total-orange?style=for-the-badge)](#-series-catalog)
